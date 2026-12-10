@@ -1,0 +1,23 @@
+{
+  "name": "sjpp",
+  "version": "0.0.0",
+  "description": "",
+  "homepage": "https://github.com/sjpp-lang/SJPP#readme",
+  "bugs": {
+    "url": "https://github.com/sjpp-lang/SJPP/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sjpp-lang/SJPP.git"
+  },
+  "license": "MIT",
+  "author": "sjpp team",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node tests.js"
+  },
+  "dependencies": {
+    "sjpp-compiler": "github:sjpp-lang/compiler"
+  }
+}
