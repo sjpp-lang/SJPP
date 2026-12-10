@@ -1,7 +1,9 @@
 import compiler from "sjpp-compiler"
+import parser from "sjpp-parser"
 
 const SJPP = {
-    compiler
+    compiler,
+    parser
 }
 
 export default SJPP

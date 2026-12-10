@@ -18,6 +18,7 @@
     "test": "node tests.js"
   },
   "dependencies": {
-    "sjpp-compiler": "github:sjpp-lang/compiler"
+    "sjpp-compiler": "github:sjpp-lang/compiler",
+    "sjpp-parser": "github:sjpp-lang/parser"
   }
 }
