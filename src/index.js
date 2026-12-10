@@ -1,0 +1,1 @@
+import compiler from "sjpp-compiler"
