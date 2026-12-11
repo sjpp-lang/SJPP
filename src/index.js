@@ -1,6 +1,6 @@
 import compiler from "sjpp-compiler"
 import parser from "sjpp-parser"
-import runSJPP from "./run.js"
+import runSJPP from "./compile.js"
 
 const SJPP = {
     compiler,

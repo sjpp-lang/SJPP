@@ -1,13 +1,13 @@
 import compiler from "sjpp-compiler"
 import parser from "sjpp-parser"
 
-const runSJPP = async (code, settings) => {
+const compileSJPP = async (code, settings) => {
     const comp = new compiler(settings)
     const parsed = await parser.parse(code)
-    const res = await comp.exec(parsed)
+    const res = await comp.compile(parsed)
     return res
 }
 
 export {
-    runSJPP as default
+    compileSJPP as default
 }
