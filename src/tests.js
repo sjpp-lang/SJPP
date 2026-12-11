@@ -3,13 +3,18 @@ import SJPP from "./index.js"
 console.log(await SJPP.run(`
 #install console as io
 
-io_log("console works")
-io_warn("this is a warning")
-io_error("this is an error")
+int x = 7
+bool ok = (x > 5 and x < 10) or not (x == 42)
 
-int i = 1
-while (i <= 3) {
-    io_log("loop iteration")
-    i++
+if (ok) {
+    io_log("logic works")
+}
+
+if (not false) {
+    io_log("not works")
+}
+
+if (!(x == 42)) {
+    io_log("bang works")
 }
 `, { enableConsole: true, customConsole: false }))
