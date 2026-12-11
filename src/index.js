@@ -5,7 +5,8 @@ import runSJPP from "./compile.js"
 const SJPP = {
     compiler,
     parser,
-    run: runSJPP
+    run: runSJPP,
+    compile: runSJPP
 }
 
 export default SJPP

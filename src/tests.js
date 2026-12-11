@@ -1,3 +1,3 @@
 import SJPP from "./index.js"
 
-await SJPP.run("const buben = \"abc\"")
+console.log(await SJPP.compile(`int64 buben = "abc"\nfunc add(a,b){ int x = a }`))
