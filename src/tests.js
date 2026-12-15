@@ -1,12 +1,16 @@
 import SJPP from "./index.js"
 
 console.log(await SJPP.run(`
-#install cast as cast
 #install console as console
 
-int8 x = 100
-int8 y = 200
-console_log(x + y)
-console_log(typeof(x + y))
-console_log(typeof(y - x))
+try {
+    list arr = [1, 2, 3]
+    console_log(arr[1])
+    console_log(arr[3])
+} catch (Error e) {
+    console_log(e.type)
+    console_log(e.message)
+}
+console_log(typeof(e))
+console_log("program continues")
 `, { enableConsole: true, customConsole: false }))
