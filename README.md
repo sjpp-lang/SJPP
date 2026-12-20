@@ -1,1 +1,2 @@
-documentation https://github.com/sjpp-lang/SJPP/wiki
+Main repository of SJP++
+documentation - docs.md
