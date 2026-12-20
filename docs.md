@@ -131,7 +131,7 @@ get добавляет ещё один ключ класса - это функц
 ### Вызов
 Мы знаем что try/catch обрабатывает ошибки. А их можно вызвать самостоятельно - для этого и нужен throw.
 Синтаксис: throw value
-value может быть чем угодно. но обычно там экземпляр одного из этих классов: Error, SyntaxError, TypeError или NameError
+value может быть чем угодно. но обычно там экземпляр одного из этих классов: Error, SyntaxError, TypeError, NameError, IndexError, ArgumentError, PropertyError, ConstError, EventError, CompilerError или PrivateError
 ### Типы ошибок
 В SJP++ есть несколько групп ошибок: Ошибки компиляции, ошибки парсинга и ошибки выполнения
 #### Ошибки компиляции
