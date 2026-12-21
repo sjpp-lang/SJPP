@@ -3,11 +3,18 @@ import SJPP from "./index.js"
 console.log(await SJPP.run(`
 #install console as console
 
-try {
-    throw new ConstError("не трогай констату")
-} catch e {
-    console_log(typeof(e))
-    console_log(e.value.message)
-    console_log(e.value.type)
+int x = 0
+switch (x) {
+    case 1 {
+        console_log("Bublik!")
+        break
+    }
+    case 0 {
+        console_log("Nubric!")
+        break
+    }
+    case 2 {
+        console_log("Dubric!")
+    }
 }
 `, { enableConsole: true, customConsole: false }))
