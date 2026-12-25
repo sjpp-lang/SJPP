@@ -15,10 +15,15 @@
   "type": "module",
   "main": "src/index.js",
   "scripts": {
-    "test": "node src/tests.js"
+    "test": "node src/tests.js",
+    "umd": "npx webpack"
   },
   "dependencies": {
     "sjpp-compiler": "github:sjpp-lang/compiler",
     "sjpp-parser": "github:sjpp-lang/parser"
+  },
+  "devDependencies": {
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0"
   }
 }
