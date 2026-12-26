@@ -7,6 +7,13 @@ const runSJPP = async (code, settings) => {
     await comp.exec(parsed)
 }
 
+const customRun = async (code, Compiler, Parser, settings) => {
+    const comp = new Compiler(settings)
+    const parsed = await Parser.parse(code)
+    await comp.exec(parsed)
+}
+
 export {
-    runSJPP as default
+    runSJPP as default,
+    customRun
 }
