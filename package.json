@@ -1,6 +1,6 @@
 {
   "name": "sjpp-lang",
-  "version": "0.3.4-beta.5",
+  "version": "0.3.4",
   "description": "",
   "homepage": "https://github.com/sjpp-lang/SJPP#readme",
   "bugs": {
@@ -19,8 +19,8 @@
     "umd": "npx webpack"
   },
   "dependencies": {
-    "sjpp-compiler": "^0.3.2-beta.3",
-    "sjpp-parser": "^0.3.2-beta.3"
+    "sjpp-compiler": "^0.3.2",
+    "sjpp-parser": "^0.3.2"
   },
   "devDependencies": {
     "webpack": "^5.114.4",
