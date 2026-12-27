@@ -19,7 +19,7 @@
     "umd": "npx webpack"
   },
   "dependencies": {
-    "sjpp-compiler": "^0.3.2-beta.1",
+    "sjpp-compiler": "^0.3.2-beta.2",
     "sjpp-parser": "^0.3.2-beta.3"
   },
   "devDependencies": {
